@@ -1,7 +1,6 @@
-
 Continue EFB - Ideas
 
-- Built-in EFB app for Microsoft Flight Simulator 2024 (PC only for now)
+- Built-in EFB app for Microsoft Flight Simulator 2024
 
 What it should do:
 
@@ -13,6 +12,7 @@ What it should do:
   - Landing rate (fpm) and G-force
   - Whether I landed inside the touchdown zone (and how close to the centerline)
   - Whether the approach was actually stable
+  - Also record and show the amount of bounces and their landing rate en G-force during landing
 - Generate a landing score for each flight (not just rewarding "butter" landings)
 - Keep track of my overall stats over time:
   - Average landing score
@@ -29,3 +29,10 @@ What it should do:
 - Autoland marker:
   - Tag autolands clearly
   - Still save them as completed flights in the logbook, but don't count them toward my manual averages
+- Hosted on my own website so people can download it from there, whilst also putting it on flightsim.to
+
+Potentially might do:
+
+- Find a way to get it on consoles e.g. XBox as well
+- Ability to be linked to simbrief in order for it to know what flight you are currently doing. 
+- an optional small on boarding tutorial ( this will depend on how everything will be implemented, if i think it is too complicated/users report that it is too complicated, i will implement it )
